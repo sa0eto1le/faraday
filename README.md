@@ -80,5 +80,5 @@ Les expérimentations réseau sont réalisées sur mon propre matériel.
 ---
 
 <p align="center">
-  <sub><i>Code source sous licence GNU GPL-3.0 | Créations artistiques originales sous licence CC BY-SA 4.0.</i></sub>
+  <sub><i>Code source sous licence GNU GPL-3.0  |  Créations artistiques originales sous licence CC BY-SA 4.0.</i></sub>
 </p>
