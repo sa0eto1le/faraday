@@ -37,7 +37,7 @@ Les expérimentations réseau sont réalisées sur mon propre matériel.
 
 ## Métamorphose
 
-- [ ] Détection et analyse de la connexion Wi-Fi
+- [x] Détection et analyse de la connexion Wi-Fi
 - [ ] Respiration lumineuse
 - [ ] Séquences de réveil et d'endormissement
 - [ ] Battements d'ailes
