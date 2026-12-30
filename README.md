@@ -34,6 +34,7 @@ et sa lumière s'éteint progressivement...
 - Art cinétique
 
 Faraday héberge son propre réseau Wi-Fi local. La connexion est volontaire et le programme n'enregistre aucune donnée personnelle.
+
 *La seule victime de votre connexion est un papillon. Vos données vous appartiennent. Ses ailes aussi.*
 
 ## Métamorphose
