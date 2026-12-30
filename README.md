@@ -33,7 +33,8 @@ et sa lumière s'éteint progressivement...
 - PWM et modulation lumineuse
 - Art cinétique
 
-Les expérimentations réseau sont réalisées sur mon propre matériel.
+Faraday héberge son propre réseau Wi-Fi local. La connexion est volontaire et le programme n'enregistre aucune donnée personnelle.
+*La seule victime de votre connexion est un papillon. Vos données vous appartiennent. Ses ailes aussi.*
 
 ## Métamorphose
 
