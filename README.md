@@ -75,7 +75,7 @@ Faraday héberge son propre réseau Wi-Fi local. La connexion est volontaire et 
 <br>
 
 <p align="center">
-<i><sub>- a little bit of disobedience, by sa0 -</sub></i>
+<i><sub>- a little bit of resistance, by sa0 -</sub></i>
 </p>
 
 ---
