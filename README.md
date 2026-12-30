@@ -45,7 +45,7 @@ Faraday héberge son propre réseau Wi-Fi local. La connexion est volontaire et 
 - [ ] Battements d'ailes
 - [ ] Mécanisme d'envol
 - [ ] Expérimentations de blindage électromagnétique
-- [ ] (re)Naissance de Faraday
+- [ ] Naissance de Faraday
 
 ---
 <h3 align="center">! Projet en cours de développement !</h3>
